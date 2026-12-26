@@ -63,3 +63,6 @@
 	path = plugins/core/Standard/qSemSeg
 	url = https://github.com/DanielRoncelli/qSemSeg.git
 	branch = master
+[submodule "plugins/core/Standard/ccCloudLid"]
+	path = plugins/core/Standard/ccCloudLid
+	url = https://github.com/uavdevua/ccCloudLid.git
